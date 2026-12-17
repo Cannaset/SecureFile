@@ -1,0 +1,16 @@
+target/
+*.class
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.sfile
+*.key
+*.pem
+*.p12
+*.jks
+*.tmp
+local-data/
+.DS_Store
+Thumbs.db

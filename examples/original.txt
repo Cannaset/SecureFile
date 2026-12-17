@@ -1,0 +1,3 @@
+SecureFile demonstration input.
+This synthetic text contains no personal or confidential information.
+Use it for an encryption and decryption round-trip test.
