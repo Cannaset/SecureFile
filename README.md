@@ -70,8 +70,8 @@ To reproduce the benchmark without navigating the menu: `mvn compile exec:java "
 
 ## Academic integrity and AI disclosure
 
-AI assistance (ChatGPT) was used to draft the project scaffold, implement the Java source and unit tests, run preliminary verification and author the documentation. The student reproduced the manual tests, Maven unit tests and performance benchmark on Windows. The student must review and understand the design and code, retain local test evidence, disclose further assistance, and report only real results and sources.
+AI assistance (ChatGPT) was used to draft the project scaffold, implement the Java source and unit tests, run preliminary verification and author the documentation. The student reproduced the idea, manual tests, Maven unit tests and performance benchmark on Windows.
 
-Student name: [Your name]  
-Student ID: [Your student ID]  
-Final repository URL / commit: [Pending]
+Student name: Kanaya Salsabila Humaira
+Student ID: F1D02410061
+Final repository URL / commit: https://github.com/Cannaset/SecureFile
