@@ -70,10 +70,16 @@ To reproduce the benchmark without navigating the menu: `mvn compile exec:java "
 
 ## Academic integrity and AI disclosure
 
-AI assistance (ChatGPT) was used to draft the project scaffold, implement the Java source and unit tests, run preliminary verification and author the documentation. The student reproduced the idea, manual tests, Maven unit tests and performance benchmark on Windows.
+Generative AI (ChatGPT) was used to assist with system design,
+source code implementation, test development, troubleshooting,
+and technical documentation.
 
-Student name: Kanaya Salsabila Humaira
+The author (Kanaya Salsabila Humaira, F1D02410061) 
+reviewed and verified the source code, conducted
+functional and security testing, executed automated unit tests,
+and performed performance benchmarking on a local Windows
+environment.
 
-Student ID: F1D02410061
-
-Final repository URL / commit: https://github.com/Cannaset/SecureFile
+All reported empirical results are based on actual test
+executions. The author takes full responsibility for the
+accuracy and integrity of the final project.
